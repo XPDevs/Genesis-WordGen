@@ -1,0 +1,29 @@
+{"type": "relation_lexeme", "relation": "likes", "forms": ["like", "likes", "love", "loves", "enjoy", "enjoys", "prefer", "prefers", "favour", "favours"], "display": "you like"}
+{"type": "relation_lexeme", "relation": "dislikes", "forms": ["dislike", "dislikes", "hate", "hates", "detest", "detests"], "display": "you dislike"}
+{"type": "relation_lexeme", "relation": "wants", "forms": ["want", "wants", "wanted", "need", "needs", "needed", "would like"], "display": "you want"}
+{"type": "relation_lexeme", "relation": "bought", "forms": ["buy", "buys", "bought", "purchase", "purchases", "purchased", "get", "gets", "got"], "display": "you bought"}
+{"type": "relation_lexeme", "relation": "owns", "forms": ["own", "owns", "owned", "have", "has", "had"], "display": "you own"}
+{"type": "relation_lexeme", "relation": "uses", "forms": ["use", "uses", "used", "using"], "display": "you use"}
+{"type": "relation_lexeme", "relation": "studies", "forms": ["study", "studies", "studied", "learn", "learns", "learned"], "display": "you study"}
+{"type": "relation_lexeme", "relation": "works_at", "forms": ["work at", "works at", "worked at", "work for", "works for", "worked for"], "display": "you work at"}
+{"type": "relation_lexeme", "relation": "lives_in", "forms": ["live in", "lives in", "lived in", "live at", "lives at", "lived at", "live near", "lives near", "lived near"], "display": "you live in"}
+{"type": "relation_lexeme", "relation": "is_named", "forms": ["am called", "is called", "are called", "am named", "is named", "are named"], "display": "you are named"}
+{"type": "relation_lexeme", "relation": "has_property", "forms": ["am", "is", "are", "was", "were"], "display": "you are"}
+{"type": "query_relation", "relation": "likes", "forms": ["like", "likes", "love", "enjoy", "prefer", "favour"]}
+{"type": "query_relation", "relation": "dislikes", "forms": ["dislike", "dislikes", "hate", "detest"]}
+{"type": "query_relation", "relation": "bought", "forms": ["buy", "bought", "purchase", "purchased", "get", "got"]}
+{"type": "query_relation", "relation": "studies", "forms": ["study", "studying", "studies", "learn", "learning"]}
+{"type": "query_relation", "relation": "works_at", "forms": ["work", "working", "employed"]}
+{"type": "query_relation", "relation": "lives_in", "forms": ["live", "living", "lives"]}
+{"type": "query_relation", "relation": "wants", "forms": ["want", "wanted", "need", "needed"]}
+{"type": "intent_cues", "key": "wh_words", "forms": ["what", "who", "which", "whose", "where", "when", "why", "how"]}
+{"type": "intent_cues", "key": "request", "forms": ["please"]}
+{"type": "intent_cues", "key": "social", "forms": ["thank", "thanks", "sorry"]}
+{"type": "intent_cues", "key": "opinion", "forms": ["think", "believe", "know"]}
+{"type": "response_cues", "key": "gratitude", "forms": ["thank", "thanks"]}
+{"type": "response_cues", "key": "apology", "forms": ["sorry"]}
+{"type": "response_cues", "key": "greetings", "forms": ["hello", "hi", "hey", "good morning", "good afternoon", "good evening"]}
+{"type": "response_cues", "key": "personal_preference", "forms": ["like", "love", "hate", "prefer", "enjoy", "feel", "remember", "experience"]}
+{"type": "response_cues", "key": "positive_emotion", "forms": ["happy", "glad", "pleased", "excited", "good", "great", "wonderful", "lovely", "amazing", "proud", "relieved", "calm", "content", "brilliant", "fantastic", "excellent", "cheerful", "hopeful"]}
+{"type": "response_cues", "key": "difficult_emotion", "forms": ["sad", "upset", "worried", "angry", "tired", "awful", "bad", "terrible", "horrible", "dreadful", "rough", "exhausted", "drained", "stressed", "overwhelmed", "lonely", "anxious", "nervous", "hurt", "disappointed", "frustrated", "annoyed", "miserable", "unhappy", "ill", "sick"]}
+{"type": "response_cues", "key": "want_or_need", "forms": ["want", "need", "would like"]}

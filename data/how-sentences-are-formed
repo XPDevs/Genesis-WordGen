@@ -1,0 +1,1697 @@
+# A complete analysis of how sentences are formed in British English
+
+The aim is to understand how any sentence is constructed, from the smallest grammatical building blocks to complex sentences containing multiple clauses, embedded information, conditions, questions, and several layers of meaning.
+
+This is an analysis of the system behind sentence formation, not a list of particular words or a guide to writing a few memorised sentence patterns. The principles should apply to new words, unfamiliar subjects, and sentences you have never encountered before.
+
+The focus is standard British English, including its grammar, punctuation, spelling conventions where relevant, and the distinctions between grammatical structure and natural-sounding expression.
+
+The analysis will cover:
+
+1. The foundations of sentence structure.
+2. Word classes and their grammatical functions.
+3. Phrases and how they are assembled.
+4. Clauses and the relationship between subjects and verbs.
+5. How verbs control sentence structure.
+6. Tense, aspect, mood, voice and modality.
+7. Questions, negatives, commands and exclamations.
+8. Simple, compound, complex and compound-complex sentences.
+9. Word order, information structure and emphasis.
+10. Agreement, reference, coordination and subordination.
+11. Punctuation and written sentence boundaries.
+12. Ambiguity, grammatical errors and naturalness.
+13. A systematic method for analysing almost any sentence.
+14. The underlying principles that allow sentences to be generated rather than memorised.
+
+One important distinction runs through the entire analysis: a sentence is not merely a sequence of words that makes sense. It is a structured grammatical unit in which words combine into phrases, phrases perform functions, and clauses express relationships between events, states, participants and ideas.
+
+## 1. What sentence formation actually is
+
+Sentence formation is the process of combining linguistic units according to grammatical rules to express a complete message.
+
+In linguistics, the study of how words and phrases are arranged into larger grammatical structures is called syntax. Syntax explains why certain arrangements work, why others do not, and how changing an arrangement can change meaning or emphasis.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.cambridge.org\&sz=32)
+
+Cambridge University Press
+
++1
+
+
+
+A useful model is:
+
+Meaning and communicative intention
+
+What the speaker or writer wants to express
+
+Grammatical choices
+
+Participants, events, time, certainty, relationships and purpose
+
+Words and phrases
+
+Noun phrases, verb phrases, adjective phrases and other constituents
+
+Clause structure
+
+Subjects, predicates, objects, complements and adverbials
+
+Complete utterance or written sentence
+
+Grammar, punctuation, context and intended interpretation
+
+This is a conceptual model, not a claim that every speaker consciously completes these steps in this exact order. People generally produce language automatically, often without thinking about grammar terminology.
+
+### 1.1 The central principle: structure, not just sequence
+
+Consider three abstract arrangements:
+
+- Participant + action.
+- Action + participant.
+- Participant + state.
+
+All three describe possible structural relationships, but English does not permit every arrangement to be used interchangeably. The order helps establish who performs an action, what happens, and what relationship exists between participants.
+
+Compare these abstract patterns:
+
+- `Subject + Verb + Object`
+- `Subject + Verb + Complement`
+- `Subject + Verb + Adverbial`
+
+The components are grammatical positions rather than particular words. Many different combinations of words can fill them.
+
+This gives us the first major principle:
+
+A sentence is generated from structural relationships, not by placing words randomly next to one another.
+
+### 1.2 Grammar, meaning and naturalness are different
+
+A sentence needs to be assessed along several dimensions.
+
+| Dimension                  | What it asks                                                           |
+| -------------------------- | ---------------------------------------------------------------------- |
+| Grammaticality             | Does the structure conform to the relevant grammatical rules?          |
+| Semantic interpretation    | What does the sentence mean?                                           |
+| Contextual appropriateness | Does it make sense in the situation?                                   |
+| Naturalness                | Would a fluent speaker ordinarily express it this way?                 |
+| Clarity                    | Can the intended meaning be understood without unnecessary difficulty? |
+| Orthographic correctness   | Is the written form punctuated, capitalised and spelt appropriately?   |
+
+These dimensions overlap, but they are not identical.
+
+A sentence may be grammatically possible yet factually implausible. Another may be grammatically correct but confusing because its references are unclear. A third may be perfectly natural in informal conversation but unsuitable for a formal report.
+
+Therefore, a comprehensive model of sentence formation cannot consist of syntax alone. It must also account for meaning, usage and context.
+
+## 2. The hierarchy of sentence construction
+
+English sentence structure can be studied as a hierarchy of increasingly complex units.
+
+## Sentence
+
+The complete grammatical unit
+
+Clause
+
+Subject–predicate relationship
+
+Phrase
+
+Words organised around a head
+
+Word
+
+Grammatical category and form
+
+Morpheme
+
+Smallest grammatical or lexical unit
+
+Sound or letter
+
+Physical or written representation
+
+This is a simplified hierarchy: words may contain morphemes, phrases contain words, clauses contain phrases, and sentences contain one or more clauses. Some grammatical analyses use additional layers and distinguish units differently.
+
+### 2.1 Words
+
+Words are the building blocks from which phrases are constructed. A word can have a lexical meaning, a grammatical role, or both.
+
+Words also have grammatical forms. A verb may have forms associated with tense, agreement, participles or infinitives. A noun may have singular and plural forms or a possessive form.
+
+A word's form can constrain where it occurs and what other elements can accompany it.
+
+### 2.2 Morphemes
+
+A morpheme is the smallest unit that contributes a grammatical or lexical meaning.
+
+There are two particularly useful categories:
+
+- Free morphemes: can occur independently as words.
+- Bound morphemes: must attach to another element.
+
+Bound morphemes can mark features such as plurality, possession, tense or participial form.
+
+This matters because sentence formation does not operate only on whole dictionary words. It also depends on the grammatical forms of those words.
+
+### 2.3 Phrases
+
+A phrase is a grammatical unit built around a central element, called its head. A phrase can contain one word or many words.
+
+The head determines the phrase's general category and often controls what other material may appear with it.
+
+For example, a noun phrase can contain a noun together with determiners, modifiers and additional information. A verb phrase can contain a main verb and auxiliary verbs.
+
+### 2.4 Clauses
+
+A clause is a grammatical unit organised around a predicate, usually with a subject in finite clauses. It expresses a relationship such as an action, event, state, perception, judgement or proposition.
+
+A clause can form a complete sentence, or it can function as part of a larger sentence.
+
+### 2.5 Sentences
+
+A written sentence normally begins with a capital letter and ends with terminal punctuation. Grammatically, it contains at least one main clause in the standard definition used by learner grammars.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://dictionary.cambridge.org\&sz=32)
+
+Cambridge Dictionary
+
++1
+
+
+
+The number of words does not determine the number of clauses. Nor does sentence length determine grammatical complexity.
+
+A long sentence can contain one clause with many modifiers. A short sentence can contain several clauses.
+
+## 3. Word classes: the categories from which sentences are built
+
+A word's word class, also called its part of speech, describes its grammatical category. Its function describes the job it performs in a particular structure.
+
+These must be distinguished. The same word form can belong to different classes in different contexts.
+
+The major word classes in English include nouns, verbs, adjectives, adverbs, determiners, pronouns, prepositions, conjunctions and interjections. Traditional grammars often group some of these categories differently.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://dictionary.cambridge.org\&sz=32)
+
+Cambridge Grammar
+
++1
+
+
+
+### 3.1 Nouns
+
+Nouns can refer to people, objects, places, events, substances, qualities, abstract concepts and other entities.
+
+Their most important sentence-building role is as the head of a noun phrase.
+
+Noun phrases can function as:
+
+- Subjects.
+- Direct or indirect objects.
+- Subject or object complements.
+- Objects of prepositions.
+- Noun phrases within other phrases.
+
+Nouns also have grammatical properties, including number and, for many nouns, countability.
+
+A count noun can ordinarily be counted individually. A mass noun is generally treated as an undivided substance or concept. These distinctions affect which determiners and quantifiers can accompany a noun.
+
+### 3.2 Verbs
+
+Verbs form the centre of the predicate and are crucial to sentence structure.
+
+They can express events, actions, states, processes, experiences, relationships and changes.
+
+Verbs determine many of the structures that can follow them. Some can occur without an object, some take an object, some take two objects, and some require a complement.
+
+Verbs also participate in systems of tense, aspect, voice, mood, agreement and modality.
+
+For sentence generation, the verb is especially important because choosing a verb often determines which grammatical pattern is available next.
+
+### 3.3 Adjectives
+
+Adjectives commonly describe or classify the properties of entities, but their functions extend beyond simply adding description.
+
+An adjective can:
+
+- Modify a noun within a noun phrase.
+- Function as a subject complement.
+- Function as an object complement.
+- Appear in a comparative or superlative construction.
+- Take its own modifiers or complements.
+
+Adjectives differ in the constructions they permit. Some allow degree modification; others are generally not used in the same way. Some can occur before a noun, while others are more restricted.
+
+### 3.4 Adverbs
+
+Adverbs can modify verbs, adjectives, other adverbs, phrases or whole clauses.
+
+Their meanings include manner, frequency, time, place, degree, probability, viewpoint and evaluation.
+
+Their position is not arbitrary. The location of an adverb can influence its scope: the part of the sentence that it modifies.
+
+For example, an adverb can describe how an event occurs, how likely a proposition is, or how frequently a situation occurs. These are different grammatical and semantic relationships.
+
+### 3.5 Determiners
+
+Determiners help establish how a noun phrase refers to something. They can signal definiteness, quantity, possession, selection or other reference-related information.
+
+They appear within noun phrases and interact with the noun's number and countability.
+
+English noun phrases have restrictions on determiner combinations and ordering. A noun phrase cannot be constructed simply by stacking any number of determiners in any order.
+
+### 3.6 Pronouns
+
+Pronouns can stand in for noun phrases or perform related referring functions.
+
+They include personal, possessive, reflexive, demonstrative, interrogative and relative forms.
+
+Pronouns create links between parts of a sentence and between sentences in a wider text. Their interpretation often depends on grammatical position, agreement and context.
+
+A pronoun must have an interpretable reference or fulfil another recognised grammatical function. When its reference is unclear, the sentence can be confusing even if its syntax is otherwise correct.
+
+### 3.7 Prepositions
+
+Prepositions head preposition phrases. Such phrases commonly express relationships involving location, direction, time, cause, means, source, topic and other semantic relations.
+
+A preposition phrase may function as an adjunct, a complement, a noun modifier or part of another construction.
+
+Prepositions are not freely interchangeable. Their selection depends on the relationship being expressed and the grammatical construction in which they occur.
+
+### 3.8 Conjunctions and other linking elements
+
+Conjunctions help coordinate or subordinate grammatical units.
+
+Coordinating conjunctions connect units that have an equivalent grammatical status within the relevant construction.
+
+Subordinating conjunctions introduce or help establish dependent clauses.
+
+Other linking expressions can connect ideas across sentences or indicate relationships such as contrast, consequence, addition or sequence.
+
+A linking word does not automatically make a sentence grammatically correct. The structures on both sides of the link must be compatible with the construction being formed.
+
+### 3.9 Auxiliary verbs
+
+Auxiliary verbs are particularly important because they help build grammatical constructions involving tense, aspect, voice, negation, questions and modality.
+
+English distinguishes primary auxiliaries from modal auxiliaries. The distinction affects their forms and the structures that can follow them.
+
+Auxiliaries can also determine word order, particularly in interrogative and negative clauses.
+
+### 3.10 Interjections and discourse markers
+
+Interjections express reactions or help manage interaction. Discourse markers organise conversation or indicate how an utterance relates to what came before.
+
+These elements can occur at the edges of sentences or as independent utterances. Their grammatical integration varies.
+
+They are important because real communication includes more than the core subject–predicate structure.
+
+## 4. Grammatical categories are not grammatical functions
+
+This distinction is fundamental to a complete analysis.
+
+A category tells you what a unit is. A function tells you what it does.
+
+| Category           | Possible function                                       |
+| ------------------ | ------------------------------------------------------- |
+| Noun phrase        | Subject, object, complement or prepositional object     |
+| Verb phrase        | Predicate                                               |
+| Adjective phrase   | Modifier or complement                                  |
+| Adverb phrase      | Adjunct or modifier                                     |
+| Preposition phrase | Adjunct, complement or modifier                         |
+| Clause             | Main clause, subordinate clause or embedded constituent |
+
+The same category can perform different functions. The same function can be performed by different categories.
+
+For instance, the subject of a clause is often a noun phrase, but it can also be realised by a clause in an appropriate construction.
+
+Likewise, a location-related expression may be realised by a preposition phrase, but other constructions can communicate location too.
+
+This distinction prevents a common analytical mistake: assuming that a particular grammatical function must always be represented by one specific word class.
+
+The distinction between category and function is central to constituent-based grammar.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.cambridge.org\&sz=32)
+
+Grammar for English Language Teachers
+
++1
+
+
+
+## 5. Phrases: how words become organised units
+
+A phrase is not just a group of words placed together. Its members are connected by grammatical relationships.
+
+Each phrase normally has a head, which determines the phrase's category. Other elements may specify, modify, complete or otherwise relate to the head.
+
+The principal phrase types are noun phrases, verb phrases, adjective phrases, adverb phrases and preposition phrases.
+
+### 5.1 Noun phrase structure
+
+A noun phrase can be analysed using these possible components:
+
+Determiner
+
+Establishes reference or quantity, where required
+
+Premodification
+
+Material before the noun head, such as adjectives
+
+Head
+
+The central noun or other nominal element
+
+Postmodification or complement
+
+Additional material following the head
+
+This is a flexible template, not a compulsory four-part formula. A noun phrase can consist of a single noun, and many phrases omit several of these components.
+
+The head determines the phrase's central reference and helps establish grammatical properties such as number.
+
+A modifier narrows, describes or otherwise elaborates the head. A complement provides information licensed or required by the head or construction. A postmodifier follows the head and may be realised by a phrase or clause.
+
+An important consequence is that noun phrases can contain other phrases and clauses. A sentence can therefore contain a complex noun phrase without introducing another main clause.
+
+### 5.2 Verb phrase structure
+
+A verb phrase is organised around a main verb. It may include auxiliaries that express grammatical distinctions.
+
+Its structure can represent:
+
+- The event or state.
+- Tense and aspect.
+- Passive or active voice.
+- Modal meanings such as possibility or obligation.
+- Negation.
+- The relationship between the verb and its complements.
+
+The order of auxiliaries follows grammatical rules. For example, when several auxiliaries are present, their arrangement is constrained by the construction, and the main verb takes a form appropriate to the preceding auxiliary.
+
+Not every verb phrase contains several auxiliaries. Some contain only a main verb.
+
+In traditional school grammar, the predicate is often treated as the verb and the material associated with it. More technical grammatical frameworks distinguish the verb phrase from the larger predicate and analyse the clause's components in greater detail.
+
+### 5.3 Adjective phrase structure
+
+An adjective phrase is organised around an adjective.
+
+It can contain a degree modifier, a complement or other elaborating material.
+
+Adjective phrases may occur within noun phrases or function as complements in clauses. The grammatical position determines their role.
+
+An adjective used as a modifier and the same adjective used as a complement do not perform identical functions, even though they belong to the same word class.
+
+### 5.4 Adverb phrase structure
+
+An adverb phrase is organised around an adverb.
+
+It may contain degree modifiers or other permitted material. Its function depends on where it occurs and what it modifies.
+
+Adverb phrases can modify a verb phrase, an adjective phrase, another adverb phrase or a larger clause.
+
+### 5.5 Preposition phrase structure
+
+A preposition phrase is organised around a preposition and commonly includes a complement.
+
+It can express relationships between entities, events and circumstances.
+
+A preposition phrase can modify a noun, complement an adjective or verb, or act as an adjunct to a clause.
+
+Its meaning is not determined solely by the preposition. The surrounding construction and context contribute to interpretation.
+
+### 5.6 Recursion: why phrases can become extremely long
+
+English allows grammatical structures to contain other structures of the same general kind. This is known as recursion.
+
+A noun phrase can contain a relative clause. That clause can contain another noun phrase, which can itself contain a relative clause.
+
+A phrase can also contain several layers of modifiers and complements.
+
+This process makes it possible to generate sentences of theoretically unbounded length, although real communication is limited by memory, processing difficulty, relevance and readability.
+
+The key point is that complexity is produced through nested grammatical relationships, not simply by adding more words in a flat sequence.
+
+## 6. Clauses: the central unit of sentence formation
+
+A clause contains a predicate and, in typical finite clauses, a subject. It establishes a relationship between the subject and what is predicated about it.
+
+The clause is especially important because it provides the main framework in which grammatical relations, tense, negation and sentence type operate.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://dictionary.cambridge.org\&sz=32)
+
+Cambridge Dictionary
+
++1
+
+
+
+### 6.1 The subject
+
+The subject is a grammatical function, not simply the person or thing performing an action.
+
+It commonly determines subject–verb agreement and occupies a characteristic position in standard declarative English.
+
+A subject may refer to:
+
+- An agent performing an action.
+- An entity undergoing a process.
+- Something in a state.
+- Something being identified or described.
+- A grammatical placeholder required by the construction.
+
+The subject is therefore not always the semantic actor.
+
+In a passive construction, for example, the subject may represent the entity affected by an event rather than the person or thing performing it.
+
+### 6.2 The predicate
+
+The predicate communicates what is asserted, asked, commanded or otherwise presented about the subject.
+
+It normally includes the verb and may include objects, complements and adverbials.
+
+The predicate is not necessarily a single word. It can contain a complex verb phrase and several other constituents.
+
+### 6.3 The object
+
+An object is a grammatical function associated with particular verb patterns.
+
+The main types are:
+
+- Direct object: the object directly associated with the verb's action or relation.
+- Indirect object: commonly identifies a recipient, beneficiary or other participant in a construction with two objects.
+- Prepositional object: the complement of a preposition.
+
+Objects are not required in every clause. Whether a verb takes an object depends on the verb's use and the construction.
+
+Some verbs permit an object in one use and no object in another. Some require an object or another complement to complete the intended construction.
+
+### 6.4 Complements
+
+A complement completes or characterises the meaning of a grammatical head or construction.
+
+Two especially important clause-level types are subject complements and object complements.
+
+A subject complement provides information about the subject, often by describing or identifying it.
+
+An object complement provides information about the object, such as a resulting state or a description of what the object is considered to be.
+
+Complements differ from optional modifiers. Removing an essential complement can leave the intended construction incomplete or change its meaning substantially.
+
+However, whether something is grammatically obligatory depends on the specific use of the verb or head, not simply on the word's dictionary entry.
+
+### 6.5 Adverbials and adjuncts
+
+An adverbial is a functional term often used for material that specifies circumstances such as time, place, manner, frequency, reason or degree.
+
+An adjunct is an optional or non-selected modifier within a construction. It adds information without being required by the central grammatical pattern.
+
+The terms overlap in many analyses but are not identical in every grammatical framework.
+
+Adverbials can modify an event, a predicate, a clause or a proposition. Their scope and position affect how they are interpreted.
+
+### 6.6 The five major clause patterns
+
+A useful starting point for analysing English clauses is the following set of patterns.
+
+| Pattern | Structure                            | Main relationship                                       |
+| ------- | ------------------------------------ | ------------------------------------------------------- |
+| SV      | Subject + Verb                       | The verb requires no object or complement in this use   |
+| SVC     | Subject + Verb + Complement          | The complement characterises or identifies the subject  |
+| SVA     | Subject + Verb + Adverbial           | An adverbial completes the selected clause pattern      |
+| SVO     | Subject + Verb + Object              | The verb takes an object                                |
+| SVOO    | Subject + Verb + Object + Object     | The construction contains two object functions          |
+| SVOC    | Subject + Verb + Object + Complement | The complement characterises or identifies the object   |
+| SVOA    | Subject + Verb + Object + Adverbial  | The pattern includes an object and a selected adverbial |
+
+These are common teaching patterns, not a complete inventory of English syntax. Different grammatical frameworks classify some elements differently, and individual verbs may allow multiple patterns.
+
+The distinction between a required element and an optional addition is particularly important.
+
+An adverbial can be essential to a particular construction even though many other adverbials are optional. Therefore, the fact that a constituent expresses time or place does not automatically make it optional.
+
+### 6.7 Why the verb controls the clause pattern
+
+The verb is one of the strongest structural constraints on sentence formation.
+
+Choosing a verb involves more than choosing an event or state. It also means selecting a possible grammatical frame.
+
+A verb may license:
+
+- No object.
+- One object.
+- Two objects.
+- A subject complement.
+- An object complement.
+- A prepositional complement.
+- A clause as its complement.
+- An infinitival or participial construction.
+
+Some verbs allow several of these options, often with changes in meaning.
+
+This gives a practical rule for constructing sentences:
+
+Choose the intended relationship first, then use a verb construction that can express it.
+
+Starting with a verb and ignoring its grammatical requirements is a common cause of incomplete or ungrammatical sentences.
+
+## 7. Finite and non-finite clauses
+
+Not every clause has the same grammatical status.
+
+The distinction between finite and non-finite clauses is crucial because it explains why some clauses can function as main clauses while others usually need to be integrated into a larger structure.
+
+### 7.1 Finite clauses
+
+A finite clause contains a finite verb form. Its verb phrase participates in the grammatical system of tense and, where applicable, subject–verb agreement.
+
+Finite clauses can be declarative, interrogative or subordinate.
+
+A finite subordinate clause can have its own subject and express a proposition, while remaining grammatically dependent on another construction.
+
+### 7.2 Non-finite clauses
+
+A non-finite clause uses a non-finite verb form, such as an infinitive or participle.
+
+It may function as a complement, modifier or adjunct.
+
+Non-finite clauses can express events or states without independently marking tense in the same way as finite clauses. Their interpretation often depends on the surrounding clause and context.
+
+They can also have an expressed subject in some constructions.
+
+### 7.3 Why the distinction matters
+
+A sentence may contain several verbs without containing the same number of finite clauses.
+
+The number of verb forms is not necessarily equal to the number of clauses, because:
+
+- A verb phrase can contain auxiliaries.
+- A coordinated predicate can share grammatical material.
+- A non-finite clause may contain a verb without functioning as an independent main clause.
+- Some verbs introduce embedded clauses.
+
+A reliable analysis therefore identifies clauses by their grammatical structure rather than simply counting words that look like verbs.
+
+## 8. How English word order works
+
+English has a relatively fixed default word order compared with languages that mark grammatical roles more extensively through inflection.
+
+The usual order in a neutral declarative clause is:
+
+\\[ \text{Subject}+\text{Verb}+\text{Object} \\]
+
+This is known as SVO word order.
+
+However, English is not a language in which every sentence must follow SVO mechanically. Questions, passives, subordinate clauses, imperatives, existential constructions and focus-related constructions introduce different patterns.
+
+### 8.1 Default declarative order
+
+In a neutral declarative clause, the subject normally precedes the verb, and an object normally follows the verb.
+
+This arrangement helps readers identify grammatical relationships.
+
+Word order also helps distinguish grammatical functions where the forms themselves provide little information.
+
+### 8.2 Subject–auxiliary inversion
+
+In many direct questions, an auxiliary verb appears before the subject.
+
+This is called subject–auxiliary inversion.
+
+It is a grammatical operation rather than an arbitrary rearrangement. It does not mean that all questions begin with an auxiliary: questions involving a question word and a subject functioning as that question word can follow different patterns.
+
+### 8.3 Passive constructions
+
+A passive construction changes how participants are mapped onto grammatical functions.
+
+The affected participant commonly becomes the subject. The agent may be omitted or expressed in a separate phrase.
+
+This changes the information structure of the sentence without necessarily changing the underlying event.
+
+### 8.4 Existential constructions
+
+English uses special constructions to introduce or assert the existence of entities or situations.
+
+These constructions may use a grammatical placeholder as the subject, while the principal entity is introduced later.
+
+The grammatical subject therefore does not always correspond to the main entity being discussed.
+
+### 8.5 Fronting and inversion
+
+English can place a constituent at the beginning of a clause for emphasis, contrast or discourse organisation.
+
+Some fronting patterns leave the remaining structure largely intact. Others involve inversion or additional grammatical restrictions.
+
+Not every constituent can be moved freely. A movement that is acceptable in one construction may be unnatural or ungrammatical in another.
+
+### 8.6 Information structure and emphasis
+
+Word order is influenced by what the speaker treats as given information and what they want to present as important or new.
+
+English can use:
+
+- Canonical word order.
+- Passive voice.
+- Fronting.
+- Cleft constructions.
+- End-position placement of longer or more informative constituents.
+- Prosody in spoken language.
+
+These mechanisms affect emphasis, contrast, topic and focus.
+
+The same basic proposition can therefore be expressed in several grammatical ways, each highlighting a different aspect of the information.
+
+## 9. The verb system: tense, aspect, voice, mood and modality
+
+Verb grammar is one of the most complicated parts of sentence formation because several grammatical meanings can be expressed together within a single verb phrase.
+
+A sentence may communicate when an event occurs, whether it is ongoing or completed, whether the subject performs or receives an action, whether something is asserted or hypothetical, and how certain or obligatory the situation is.
+
+These are separate dimensions. They interact, but they should not be confused.
+
+### 9.1 Tense
+
+Tense is a grammatical system that locates a situation in relation to a temporal reference point.
+
+In English, the principal inflectional tense distinction is between present and past. The future is commonly expressed using modal auxiliaries, present forms with future reference, and other constructions rather than a dedicated future-tense inflection.
+
+Tense is not the same as time.
+
+A present-tense form can refer to a future event. A past-tense form can express distance, politeness or hypothetical meaning rather than simply locating an event in the past.
+
+To choose tense correctly, the sentence must establish the intended temporal relationship, not merely match a time expression.
+
+### 9.2 Aspect
+
+Aspect concerns how a situation is presented internally: for example, as ongoing, viewed as complete, or related to another reference time.
+
+English has two especially important grammatical aspect systems.
+
+- Progressive aspect: commonly presents a situation as ongoing or unfolding.
+- Perfect aspect: relates an earlier situation to a later reference point.
+
+They can combine.
+
+A verb phrase can therefore express tense and multiple aspectual meanings at once. This is why counting verb forms is not enough to determine the full meaning of a clause.
+
+Aspect also interacts with lexical meaning. A verb describing a state behaves differently from one describing a bounded event, so the interpretation of an aspectual construction depends on both grammar and the type of situation being described.
+
+### 9.3 Voice
+
+Voice concerns how participants in an event are represented grammatically.
+
+The principal distinction is between active and passive constructions.
+
+| Feature           | Active construction                        | Passive construction                                                |
+| ----------------- | ------------------------------------------ | ------------------------------------------------------------------- |
+| Typical subject   | The agent or another prominent participant | The affected participant                                            |
+| Verb phrase       | Active verb construction                   | A form of be or another passive construction plus a past participle |
+| Agent expression  | Commonly represented by the subject        | Can be omitted or expressed separately                              |
+| Information focus | Often foregrounds the agent or action      | Often foregrounds the affected entity or result                     |
+
+Passive voice is useful when the agent is unknown, irrelevant, obvious from context or less important than the affected entity.
+
+It is not automatically more formal, and it is not inherently less clear. Its suitability depends on the purpose and information structure of the sentence.
+
+### 9.4 Mood
+
+Mood concerns grammatical forms associated with how a proposition is presented.
+
+English uses several clause constructions to express statements, questions, commands and other communicative purposes. It also retains subjunctive forms in certain constructions and uses forms associated with hypothetical or counterfactual situations.
+
+Mood must be distinguished from the communicative function of a sentence. A declarative clause can be used to make a request indirectly, for example, while a question can function as a rhetorical device rather than a genuine request for information.
+
+### 9.5 Modality
+
+Modality expresses meanings such as possibility, ability, necessity, obligation, permission, prediction, willingness and degrees of confidence.
+
+English expresses modality through modal auxiliaries and other constructions.
+
+Modal meaning depends on context. The same grammatical form can express different meanings, and the same intended meaning can be expressed using different grammatical constructions.
+
+A sentence generator must therefore represent both the grammatical form and the intended modal interpretation.
+
+### 9.6 The auxiliary hierarchy
+
+When several auxiliaries occur together, their ordering is constrained.
+
+A useful simplified hierarchy is:
+
+1. Modal auxiliary, if present.
+2. Perfect auxiliary, if present.
+3. Progressive auxiliary, if present.
+4. Passive auxiliary, if present.
+5. Main verb in the appropriate form.
+
+Not every layer is required. The order reflects which grammatical operations are present in the construction.
+
+The following table illustrates how grammatical choices affect the verb phrase:
+
+| Grammatical choice | Structural effect                                                              |
+| ------------------ | ------------------------------------------------------------------------------ |
+| Tense              | Selects an appropriate finite verb form                                        |
+| Modality           | Introduces a modal auxiliary and constrains the following form                 |
+| Perfect aspect     | Introduces a form of have followed by a past participle                        |
+| Progressive aspect | Introduces a form of be followed by an -ing participle                         |
+| Passive voice      | Introduces a passive construction, commonly involving be and a past participle |
+| Negation           | Places negation within the appropriate part of the verb phrase                 |
+| Question formation | May require the first auxiliary to precede the subject                         |
+
+The order of these operations matters. English grammar does not permit arbitrary combinations of verb forms.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.cambridge.org\&sz=32)
+
+Cambridge Aspire website
+
++2
+
+
+
+## 10. Agreement and grammatical features
+
+Agreement is the relationship in which one grammatical element reflects features of another.
+
+In English, the most visible example is subject–verb agreement in finite clauses.
+
+### 10.1 Subject–verb agreement
+
+Agreement depends on the grammatical subject, not necessarily on the nearest noun.
+
+The subject can be a single word, a long noun phrase or a coordinated phrase. The verb must follow the agreement rules appropriate to the construction.
+
+Agreement errors frequently occur when a sentence contains intervening phrases, embedded clauses or coordinated subjects.
+
+### 10.2 Number
+
+Number distinguishes singular and plural reference in nouns and affects agreement in various constructions.
+
+However, grammatical number and conceptual number are not always identical. Some expressions refer to groups, collective entities or quantities, and their agreement patterns can vary according to the construction and variety of English.
+
+### 10.3 Person
+
+Grammatical person distinguishes first person, second person and third person.
+
+Person affects certain verb forms and pronoun choices. In English, the contrast is relatively limited in ordinary verb inflection but remains important in agreement.
+
+### 10.4 Gender and reference
+
+English pronoun choice may reflect natural gender, grammatical convention, number, animacy, reference and personal preference.
+
+Pronouns must be interpreted in context. A grammatically possible pronoun may still be unsuitable if it creates ambiguity or does not match the intended referent.
+
+### 10.5 Agreement inside noun phrases
+
+Agreement and grammatical compatibility also operate inside noun phrases.
+
+Determiners, nouns and modifiers must fit the relevant grammatical construction. Some forms vary with number or countability, while others do not.
+
+The broader principle is that grammatical features are linked across a sentence. They cannot always be selected independently for each word.
+
+## 11. Questions, negatives, commands and exclamations
+
+English has several major clause types. They differ in their grammatical structure and their typical communicative purposes.
+
+Cambridge's British English grammar reference distinguishes declarative, interrogative, imperative and exclamative clause types.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://dictionary.cambridge.org\&sz=32)
+
+Cambridge Dictionary
+
++1
+
+
+
+### 11.1 Declarative clauses
+
+Declarative clauses typically present information as a statement.
+
+Their neutral order is generally subject followed by verb phrase, with objects and other constituents appearing in positions licensed by the construction.
+
+Declarative form does not guarantee that a sentence expresses a fact. A statement can be false, uncertain, fictional or presented as an opinion.
+
+### 11.2 Interrogative clauses
+
+Interrogative clauses are commonly used to ask questions.
+
+There are two major categories:
+
+- Closed interrogatives: typically ask the listener to choose between a limited set of possibilities, often including yes or no.
+- Open interrogatives: request a missing piece of information, using a question expression.
+
+Question formation may involve inversion, a question word, an auxiliary, or a combination of these.
+
+A crucial distinction is between the grammatical form of a question and its communicative purpose. Questions can be rhetorical, indirect, polite, challenging or designed to confirm information already believed.
+
+### 11.3 Negation
+
+Negation reverses, rejects or limits the meaning of a proposition or part of a proposition.
+
+In English, clause negation is commonly expressed using not with an auxiliary. When a suitable auxiliary is not already present, the grammar generally uses a form of do in ordinary negative clauses.
+
+Negation can also target a smaller constituent rather than the entire clause.
+
+This difference is known as a difference in scope.
+
+For example, negation may reject the whole proposition, deny a particular participant's involvement, or contrast one element with another. The position of the negative element and the surrounding structure determine the interpretation.
+
+### 11.4 Commands and imperatives
+
+Imperative clauses typically express instructions, requests, invitations, warnings or commands.
+
+Their usual structure does not require an overt subject, although an explicit subject can be used for emphasis or contrast.
+
+Imperatives also interact with politeness, context and intonation. A grammatical command can sound cooperative, urgent, hostile or playful depending on how it is used.
+
+### 11.5 Exclamatives
+
+Exclamative clauses express strong evaluation, surprise or emotional emphasis.
+
+They have their own grammatical patterns. An exclamation is not simply any declarative sentence with an exclamation mark.
+
+The mark is punctuation; the clause's grammatical construction and meaning determine whether it is exclamative.
+
+### 11.6 Indirect questions
+
+An indirect question is embedded inside a larger construction.
+
+Its word order is not necessarily the same as that of a direct question. The embedded clause follows the grammatical requirements of its position within the larger sentence.
+
+This is a good example of why sentence formation cannot be reduced to one universal word-order template.
+
+### 11.7 Short answers and elliptical constructions
+
+Everyday English frequently omits material that can be recovered from the context.
+
+Short answers, responses, coordinated clauses and conversational fragments can be perfectly natural.
+
+A complete grammar must therefore distinguish between a grammatically incomplete fragment used appropriately in conversation and an unintended fragment in formal writing.
+
+## 12. How clauses combine to form sentences
+
+The number and relationship of clauses determine many traditional sentence classifications.
+
+There are three main structural patterns taught in English grammar: simple, compound and complex sentences. A compound-complex sentence combines coordination and subordination.
+
+These classifications depend on clause structure, not on the length of the sentence.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://dictionary.cambridge.org\&sz=32)
+
+Cambridge Dictionary
+
++1
+
+
+
+### 12.1 Simple sentences
+
+A simple sentence contains one main clause.
+
+It may still contain a long subject, a complex verb phrase, several modifiers, coordinated phrases or other internal complexity.
+
+A simple sentence is therefore not necessarily short.
+
+### 12.2 Compound sentences
+
+A compound sentence contains two or more coordinated main clauses.
+
+Coordination establishes a relationship between units of equivalent grammatical status. The relationship may express addition, contrast, choice, consequence or another connection.
+
+The coordinating element joins the clauses, but the clauses retain their status as main clauses.
+
+### 12.3 Complex sentences
+
+A complex sentence contains a main clause and at least one subordinate clause.
+
+The subordinate clause performs a function within the larger grammatical structure. It can supply a reason, condition, time relationship, description, reported content or other information.
+
+Subordination allows one proposition to be presented as dependent on, embedded within or otherwise related to another.
+
+### 12.4 Compound-complex sentences
+
+A compound-complex sentence combines coordinated main clauses with at least one subordinate clause.
+
+It therefore contains both coordination and subordination.
+
+This classification is useful for describing sentence structure, but it does not measure quality. A simple sentence can be effective and precise, while a compound-complex sentence can be confusing or poorly constructed.
+
+### 12.5 Coordination
+
+Coordination joins units that have equivalent grammatical status in a particular construction.
+
+It can connect:
+
+- Words.
+- Phrases.
+- Clauses.
+- Larger coordinated structures.
+
+The units need to be compatible with the coordination pattern. A conjunction does not automatically make any two sequences grammatically compatible.
+
+Coordination can also involve shared material, meaning that not every coordinated unit needs to repeat all the elements present in the first one.
+
+### 12.6 Subordination
+
+Subordination establishes a dependency relationship.
+
+A subordinate clause may function as:
+
+- A noun-like constituent, such as the content of a statement or question.
+- A modifier of a noun or another constituent.
+- An adverbial clause expressing a relationship such as reason, time, condition or concession.
+- A complement selected by a verb, adjective or other head.
+
+The subordinate clause is not simply an extra sentence attached to the main sentence. It occupies a grammatical role within a larger structure.
+
+### 12.7 Relative clauses
+
+Relative clauses modify a noun phrase or, in some constructions, refer to a larger proposition.
+
+They connect information about an entity with a clause describing or identifying it.
+
+Defining relative clauses restrict the reference of the noun phrase. Non-defining relative clauses add supplementary information about an already identifiable referent.
+
+The difference affects meaning, punctuation and the kinds of relative constructions that are permitted.
+
+### 12.8 Content clauses
+
+Content clauses express the content of a thought, statement, belief, question or other mental or communicative activity.
+
+They can function as complements within larger constructions.
+
+Their internal word order follows the type of embedded clause involved. A content clause functioning as a statement does not automatically retain the word order of a corresponding direct question.
+
+### 12.9 Conditional clauses
+
+Conditional constructions relate a condition to a consequence or result.
+
+Their interpretation depends on the verb forms, modal expressions, context and the relationship between the two clauses.
+
+They can express open possibilities, hypothetical situations or counterfactual relationships. These meanings cannot be determined from one verb form alone.
+
+### 12.10 Non-finite subordinate clauses
+
+Non-finite clauses can provide additional information or act as complements without functioning as independent finite clauses.
+
+They are particularly useful for expressing related events compactly.
+
+Their subjects may be understood from context or expressed explicitly where the construction permits it. Their temporal interpretation is often dependent on the larger sentence.
+
+### 12.11 Embedding and nesting
+
+A subordinate clause may itself contain subordinate clauses.
+
+This creates layers of grammatical dependency. The meaning of each clause is interpreted in relation to the clause that contains it and the wider context.
+
+When analysing a complicated sentence, the correct method is to identify the outermost main clause first, then examine each embedded clause in turn.
+
+Trying to treat the entire sentence as one flat sequence obscures these relationships.
+
+## 13. How meaning is constructed
+
+Syntax explains how grammatical structures are formed. Semantics explains the meanings associated with those structures. Pragmatics examines how context and communicative intentions affect interpretation.
+
+A complete account of sentence formation needs all three.
+
+### 13.1 Semantic roles
+
+Participants in an event can have different semantic roles. Common roles include:
+
+- Agent: the participant that intentionally or causally initiates an action.
+- Patient: the participant affected by an action.
+- Theme: an entity that moves, is located, changes or is involved in an event.
+- Experiencer: the participant that experiences a feeling, perception or mental state.
+- Recipient: the participant receiving something.
+- Instrument: the means by which an action is carried out.
+- Goal: the endpoint or destination of a movement or transfer.
+- Source: the starting point of a movement or transfer.
+- Location: the place where a situation occurs.
+
+These are semantic roles, not grammatical functions. An agent is often the subject of an active clause, but it need not be the subject in every construction.
+
+The distinction matters because a sentence generator must represent both the event's participants and the grammatical roles assigned to them.
+
+### 13.2 Predicate and argument structure
+
+A predicate establishes a relationship involving one or more arguments.
+
+For example, a state may involve one participant, while a transfer event may involve several participants and a result.
+
+The number and type of arguments depend on the predicate and its particular use. Some participants are required by the construction; others can be left unexpressed or introduced as optional information.
+
+This is closely related to valency: the capacity of a verb or other predicate to combine with particular complements.
+
+Valency is one of the strongest foundations for systematic sentence generation because it constrains which structures can express a given meaning.
+
+### 13.3 Lexical meaning and grammatical meaning
+
+Sentence meaning is built from several sources:
+
+1. The meanings of lexical items.
+2. The grammatical relationships between them.
+3. The tense, aspect, mood, voice and modality of the clause.
+4. The meanings contributed by determiners, quantifiers and modifiers.
+5. The relationships between clauses.
+6. The interpretation supplied by context.
+
+A sentence cannot be interpreted reliably by looking up each word separately and adding the definitions together. Grammatical structure determines how those meanings combine.
+
+### 13.4 Scope
+
+Scope concerns the portion of a sentence over which a grammatical or semantic element has an effect.
+
+Negation, quantification, modality and adverbial modification can all have scope.
+
+Scope can affect whether a sentence expresses one proposition or another, even when the same general concepts appear in both.
+
+This is particularly important in complex sentences, where several modifiers or operators can interact.
+
+### 13.5 Ambiguity
+
+A sentence is ambiguous when it permits more than one interpretation.
+
+Several forms of ambiguity are relevant:
+
+- Lexical ambiguity: a word has multiple meanings.
+- Structural ambiguity: the grammatical arrangement permits multiple groupings.
+- Referential ambiguity: it is unclear which entity a pronoun or referring expression identifies.
+- Scope ambiguity: a modifier, negative element or quantifier can be interpreted over different parts of the structure.
+
+Not every ambiguity is a grammatical error. Sometimes ambiguity is deliberate or harmless. In technical instructions, legal writing and data generation, however, it may be important to minimise unintended ambiguity.
+
+### 13.6 Pragmatics and context
+
+Context influences how a sentence is understood.
+
+It can determine:
+
+- What a pronoun refers to.
+- Whether a statement is literal or ironic.
+- Whether a question is genuine or rhetorical.
+- Whether an utterance functions as a request, warning or suggestion.
+- Which information is already known.
+- Whether an omission can be recovered.
+- Which interpretation of an ambiguous structure is most plausible.
+
+A grammatically correct sentence can still fail as communication if it does not provide enough information for the intended reader.
+
+## 14. Sentence length, complexity and information density
+
+Sentence length is a measurable property, but it is not a reliable measure of grammatical sophistication.
+
+### 14.1 Length versus complexity
+
+A sentence becomes longer when more words are included. It becomes structurally more complex when additional grammatical relationships, clauses or layers of embedding are introduced.
+
+These changes are independent to some extent.
+
+A long noun phrase can make a one-clause sentence lengthy without adding another clause. Conversely, several short clauses can create a structurally complex sentence.
+
+### 14.2 Adding information
+
+New information can be introduced in several ways:
+
+- Expanding a noun phrase.
+- Adding an adjective or adverb phrase.
+- Introducing a preposition phrase.
+- Adding a complement.
+- Adding an adjunct.
+- Coordinating a phrase or clause.
+- Embedding a subordinate clause.
+- Introducing a separate main clause.
+
+Each operation has different structural consequences.
+
+A good sentence-generation system should distinguish these operations rather than treating all added text as equivalent.
+
+### 14.3 Sentence planning and information order
+
+A sentence often begins with information that provides a point of reference and ends with material that develops the message.
+
+However, this is a tendency, not a universal law. Writers can front information for contrast, delay a constituent for emphasis, or use a different structure to organise the same proposition.
+
+The appropriate order depends on grammar, context, focus and readability.
+
+### 14.4 Why excessively long sentences can fail
+
+A sentence can be grammatically valid yet difficult to process.
+
+Common causes include:
+
+- Too many layers of embedding.
+- Unclear pronoun references.
+- Long gaps between a head and its complement.
+- Several competing interpretations.
+- Poorly organised lists.
+- Too many unrelated propositions.
+- Unclear relationships between clauses.
+
+Breaking a sentence into smaller sentences can improve readability without reducing the amount of information conveyed.
+
+The aim is not to maximise sentence length or minimise it. The aim is to express the intended relationships clearly.
+
+## 15. British English: what is specific to the variety?
+
+Most of the core principles above are shared across standard varieties of English. British English does not have a completely different sentence-building system from American, Australian or other English varieties.
+
+The principal differences relevant to sentence formation involve usage, accepted constructions, conventions and register.
+
+### 15.1 Core grammar versus variety-specific usage
+
+The following distinction is important:
+
+| Area                                      | Relationship to British English                    |
+| ----------------------------------------- | -------------------------------------------------- |
+| Subject, predicate, object and complement | Core English grammar                               |
+| Phrase and clause structure               | Core English grammar                               |
+| Coordination and subordination            | Core English grammar                               |
+| Tense, aspect and voice                   | Core English grammar, with variation in usage      |
+| Spelling conventions                      | Often vary by English variety                      |
+| Punctuation conventions                   | Some differences in editorial practice             |
+| Vocabulary and collocations               | Vary by region and context                         |
+| Formality and register                    | Depend on audience, purpose and setting            |
+| Acceptability of particular constructions | Can vary by dialect, register and individual usage |
+
+A system intended for standard British English should use British conventions where they genuinely differ, but it should not impose artificial restrictions on structures shared by English varieties.
+
+### 15.2 Formal and informal British English
+
+Sentence structure varies according to context.
+
+Formal written English tends to favour explicit relationships, carefully managed references and complete grammatical constructions. Informal speech allows more ellipsis, contractions, fragments and context-dependent expressions.
+
+These are tendencies, not absolute rules.
+
+A sentence should be judged against its intended setting. A construction that is natural in conversation may be inappropriate in a formal report, while a highly elaborate written construction may sound unnatural in ordinary speech.
+
+### 15.3 British English and naturalness
+
+A sentence can follow every basic grammar rule and still sound unnatural because its word combinations, register or information structure are unusual.
+
+This is why sentence generation needs more than a set of syntactic templates. It must also account for which expressions conventionally occur together and how they are used in British English.
+
+Cambridge's British English grammar reference explicitly distinguishes grammar from collocation, register and variety-specific usage.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://dictionary.cambridge.org\&sz=32)
+
+Cambridge Dictionary
+
++1
+
+
+
+## 16. Punctuation and the written sentence
+
+Punctuation represents grammatical and rhetorical relationships in writing. It does not replace the grammar of the sentence.
+
+A sentence's grammatical structure must be understood before its punctuation can be evaluated reliably.
+
+### 16.1 Full stops
+
+A full stop normally marks the end of a declarative sentence or another written unit that requires terminal punctuation.
+
+It establishes a boundary between written sentences. It does not, by itself, determine whether the preceding text contains a complete grammatical clause.
+
+### 16.2 Commas
+
+Commas can mark boundaries, separate elements, indicate supplementary material and support the organisation of complex structures.
+
+They are not general-purpose separators between any two clauses.
+
+A comma alone does not normally join two independent clauses in standard formal writing. Doing so can produce a comma splice.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://learnenglish.britishcouncil.org\&sz=32)
+
+LearnEnglish
+
++1
+
+
+
+However, the correct placement of commas depends on the construction. A comma may be required, optional or inappropriate depending on the relationship between the elements.
+
+### 16.3 Semicolons
+
+A semicolon can link closely related independent clauses or separate complex list items.
+
+It is especially useful when the writer wants to show a close relationship without creating one long clause chain.
+
+The clauses on either side must be suitable for the relevant semicolon construction.
+
+### 16.4 Colons
+
+A colon can introduce an explanation, elaboration, list or result.
+
+It signals a relationship between the preceding material and what follows. The preceding text must be appropriately constructed for that relationship.
+
+### 16.5 Apostrophes
+
+Apostrophes mark certain possessive forms and contractions.
+
+They do not ordinarily indicate plurals. Correct apostrophe use depends on the grammatical form and intended meaning.
+
+### 16.6 Quotation marks, brackets and dashes
+
+These can mark quoted material, supplementary information, interruptions or parenthetical content.
+
+The punctuation must fit the grammatical integration of the inserted material.
+
+A parenthetical element can often be removed without destroying the main clause, while a required complement cannot simply be deleted without changing the construction.
+
+### 16.7 Capitalisation
+
+Written sentences normally begin with a capital letter. Proper nouns and other conventionally capitalised elements follow their own rules.
+
+Capitalisation helps signal written boundaries and distinguish particular kinds of expressions, but it is not a substitute for correct sentence structure.
+
+### 16.8 Punctuation cannot repair faulty syntax
+
+A comma, colon or semicolon cannot automatically make an invalid grammatical construction acceptable.
+
+The writer must first establish the grammatical relationship between the clauses or constituents, then choose punctuation that accurately represents it.
+
+## 17. Common structural errors and why they occur
+
+Understanding errors is useful because it reveals which grammatical constraints a sentence-generation system must enforce.
+
+| Error type             | Underlying problem                                                                   | General correction principle                                                    |
+| ---------------------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------- |
+| Fragment               | The written unit lacks the required main-clause structure for its intended use       | Supply or reconstruct the missing grammatical structure                         |
+| Run-on sentence        | Independent clauses are joined without an appropriate boundary or connector          | Separate the clauses or use a valid joining construction                        |
+| Comma splice           | A comma alone joins independent clauses                                              | Use appropriate coordination, punctuation or sentence division                  |
+| Agreement error        | Related grammatical features do not match                                            | Check the actual grammatical subject and construction                           |
+| Incorrect verb pattern | The selected verb is incompatible with the following construction                    | Use a licensed complement or clause pattern                                     |
+| Incorrect word order   | Constituents occur in an order not licensed by the construction                      | Apply the appropriate clause and phrase rules                                   |
+| Faulty subordination   | A dependent clause is used without a suitable main-clause relationship               | Integrate the clause into a complete structure                                  |
+| Faulty coordination    | The joined units do not fit the intended coordination pattern                        | Coordinate compatible grammatical units                                         |
+| Unclear reference      | A pronoun or referring expression has no clear interpretation                        | Clarify the intended referent                                                   |
+| Dangling modifier      | A modifier appears to describe an unintended or absent constituent                   | Place the modifier next to, or grammatically connect it to, the intended target |
+| Inconsistent tense     | The temporal relationships are not expressed as intended                             | Select tense and aspect according to the intended time relationships            |
+| Unclear scope          | The placement of a modifier or negative element creates an unintended interpretation | Reorganise the construction to make its scope clear                             |
+
+These categories are not exhaustive, and not every unusual construction is an error. Some apparent errors are acceptable in particular dialects or conversational settings.
+
+A robust grammar must distinguish genuine structural violations from acceptable variation.
+
+## 18. A general algorithm for constructing any English sentence
+
+The principles can now be brought together into a systematic procedure. This is especially useful if the analysis will be used to build a language model, grammar engine or training dataset.
+
+The objective is not to memorise a fixed collection of sentences. It is to determine which grammatical structures can express an intended meaning and then construct a valid instance of that structure.
+
+### 1
+
+Determine the intended meaning
+
+Identify the proposition, event, state or communicative purpose.
+
+### 2
+
+Identify the participants and relationships
+
+Determine the semantic roles and relationships involved.
+
+### 3
+
+Select a predicate and its valency
+
+Determine which arguments and complements the construction permits or requires.
+
+### 4
+
+Choose the clause type
+
+Select declarative, interrogative, imperative or exclamative structure as appropriate.
+
+### 5
+
+Build the core clause
+
+Assign subject, verb phrase, objects, complements and selected adverbials.
+
+### 6
+
+Choose grammatical features
+
+Determine tense, aspect, voice, mood, modality, negation and agreement.
+
+### 7
+
+Expand phrases
+
+Add determiners, modifiers, complements and other permitted constituents.
+
+### 8
+
+Combine clauses if needed
+
+Use coordination, subordination or embedding to express relationships between propositions.
+
+### 9
+
+Organise information
+
+Choose word order, reference, focus and information placement.
+
+### 10
+
+Validate and realise the sentence
+
+Check grammar, meaning, naturalness, British English usage and punctuation.
+
+These stages are a practical planning procedure, not a claim that people always think in this order. In real language production, choices interact and are often made simultaneously.
+
+### Stage 1: Determine the intended meaning
+
+The system first needs a representation of what it is trying to communicate.
+
+That representation should distinguish the main proposition from additional details.
+
+It should identify whether the intended communication concerns an event, state, relation, existence claim, question, instruction, evaluation or another type of message.
+
+### Stage 2: Identify semantic participants
+
+Determine the entities and relationships involved.
+
+The system should distinguish the roles participants play in the event from the grammatical positions they will occupy in the final sentence.
+
+This avoids the mistake of assuming that the participant performing an action must always be the grammatical subject.
+
+### Stage 3: Select a predicate and valency pattern
+
+The intended relationship constrains the choice of predicate.
+
+The predicate then constrains the structures available for expressing the participants and complements.
+
+A sentence generator should not freely combine an arbitrary verb with an arbitrary number or type of arguments.
+
+### Stage 4: Select the clause construction
+
+Decide whether the intended message requires a statement, question, command, exclamation or another construction.
+
+This choice affects word order, auxiliary placement, the presence of an explicit subject and other grammatical properties.
+
+### Stage 5: Build the core clause
+
+Establish the main grammatical relationships before adding optional information.
+
+Identify the subject, verb phrase and any objects, complements or required adverbials.
+
+This creates a structural foundation for the rest of the sentence.
+
+### Stage 6: Apply grammatical features
+
+Choose the appropriate tense, aspect, voice, mood and modality.
+
+Apply agreement and select the correct verb forms.
+
+Then construct negation or question formation where required, respecting the rules of English auxiliaries.
+
+### Stage 7: Expand phrases
+
+Add the internal structure of each phrase.
+
+For noun phrases, determine which reference markers, modifiers and postmodifiers are appropriate. For other phrase types, include only the material permitted by their heads and constructions.
+
+Expansion must preserve the existing grammatical relationships.
+
+### Stage 8: Combine clauses
+
+If the message involves multiple propositions, determine their relationship.
+
+They may be coordinated, subordinated, embedded or expressed in separate sentences.
+
+The decision should reflect both meaning and the intended level of grammatical integration.
+
+### Stage 9: Organise the information
+
+Arrange constituents according to grammatical requirements and the intended information structure.
+
+Check that references are interpretable and that the sentence's emphasis matches its purpose.
+
+### Stage 10: Validate the result
+
+Check the finished sentence against several independent criteria:
+
+- Grammatical structure.
+- Agreement and verb forms.
+- Compatibility between heads and complements.
+- Clause relationships.
+- Semantic coherence.
+- Reference and scope.
+- British English conventions.
+- Register and naturalness.
+- Punctuation and written boundaries.
+
+A sentence should not be accepted merely because it contains familiar words or resembles a training example.
+
+## 19. A formal model of sentence generation
+
+For a more technical analysis, sentence formation can be represented as a constrained generation process.
+
+Let \\(M\\) represent the intended meaning, \\(G\\) the grammatical system, \\(C\\) the communicative context, and \\(S\\) the resulting sentence.
+
+The task is to find a sentence that expresses the intended meaning while satisfying the relevant grammatical and contextual constraints:
+
+\\[ S^\*=\underset{S}{\operatorname{argmax}}\ P(S\mid M,G,C) \\]
+
+This is a conceptual formulation. It does not imply that human speakers literally calculate this probability.
+
+A grammar-driven system can also represent the task as a sequence of structural choices.
+
+### 19.1 Structural representation
+
+Before realising a sentence as words, the system can represent:
+
+- The main clause.
+- Its subject and predicate.
+- The selected verb pattern.
+- The phrase structures filling each position.
+- The grammatical features of the clause.
+- The relationship between embedded clauses.
+- The intended semantic roles.
+- The reference and scope of modifiers.
+
+This representation is often called a syntactic structure or a syntactic tree, depending on the framework.
+
+A tree captures the fact that sentence elements are hierarchically organised. It is not simply a list of word positions.
+
+### 19.2 Constraints on generation
+
+A valid sentence must satisfy interacting constraints.
+
+| Constraint               | What it controls                                                        |
+| ------------------------ | ----------------------------------------------------------------------- |
+| Category constraints     | Which types of units can occupy a grammatical position                  |
+| Valency constraints      | Which arguments and complements a predicate permits                     |
+| Agreement constraints    | Which grammatical features must match                                   |
+| Word-order constraints   | Where constituents can appear                                           |
+| Verb-form constraints    | Which forms can follow auxiliaries or occur in particular constructions |
+| Clause constraints       | How main and subordinate clauses are formed                             |
+| Semantic constraints     | Whether the structure expresses the intended relationships              |
+| Contextual constraints   | Whether references and implications are interpretable                   |
+| Usage constraints        | Whether the expression is natural and suitable for its register         |
+| Orthographic constraints | How the sentence is written and punctuated                              |
+
+The constraints operate at different levels. A sentence can satisfy the syntactic constraints but fail to communicate the intended meaning, or it can be structurally valid yet unnatural for the context.
+
+### 19.3 Grammar rules versus templates
+
+A fixed template describes one structural pattern. A grammar describes a system of patterns and the constraints governing their use.
+
+Templates can be useful for common constructions, but a comprehensive model needs more than templates because:
+
+- Constituents can be expanded recursively.
+- Verbs permit different argument structures.
+- Clauses can be embedded.
+- Grammatical features interact.
+- Word order can change under specific constructions.
+- Meaning and context influence the choice of structure.
+
+The most useful architecture is therefore a compositional grammar in which reusable structures can be combined while remaining subject to grammatical constraints.
+
+## 20. How to analyse an existing sentence
+
+Constructing a sentence and analysing one are related but distinct tasks.
+
+When analysing an existing sentence, the goal is to recover its grammatical structure from the written or spoken form.
+
+A reliable procedure is:
+
+1. Identify the sentence boundary. Establish which material belongs to the sentence and distinguish punctuation from grammatical structure.
+2. Locate the finite verb or verbs. Separate auxiliary verbs from main verbs and identify non-finite verb forms.
+3. Identify the main clause. Find the central subject–predicate relationship and determine whether the clause is declarative, interrogative, imperative or another type.
+4. Identify the clause pattern. Determine the verb's construction and locate the objects, complements and required adverbials.
+5. Divide the clause into constituents. Group words into noun phrases, verb phrases, adjective phrases, adverb phrases and preposition phrases.
+6. Identify embedded clauses. Locate relative clauses, content clauses, adverbial clauses and non-finite clauses, then determine their functions.
+7. Check grammatical relationships. Verify agreement, verb forms, coordination, subordination and constituent compatibility.
+8. Interpret meaning and context. Determine the participants, semantic roles, reference, scope, emphasis and possible ambiguities.
+9. Assess the written form. Check punctuation, capitalisation, spelling and the suitability of the sentence for its intended register.
+
+### A useful distinction when analysing
+
+Do not confuse the following questions:
+
+- What class of word is this?
+- What phrase does this word belong to?
+- What function does that phrase perform?
+- What grammatical construction contains it?
+- What meaning does the construction express?
+
+These are five different questions. Answering all five provides a much more complete analysis than simply labelling nouns, verbs and adjectives.
+
+## 21. Implications for a general-purpose English language model
+
+If the goal is to teach a model how sentences are formed, rather than to teach it a collection of vocabulary items, the training material should represent the grammar's reusable principles.
+
+### 21.1 Represent structural rules explicitly
+
+The dataset should teach the model how grammatical units combine.
+
+Useful targets include phrase structure, clause patterns, agreement, verb valency, auxiliary ordering, coordination, subordination and embedding.
+
+Each rule should describe the conditions under which a construction is permitted, rather than presenting one example as if it were the only valid arrangement.
+
+### 21.2 Distinguish grammaticality from plausibility
+
+A grammar model needs to recognise that a structurally valid sentence can express an implausible situation.
+
+Conversely, an intended meaning can be clear even when its grammatical expression is faulty.
+
+Training data should therefore avoid treating every unusual meaning as a grammar error or every comprehensible sequence as grammatically correct.
+
+### 21.3 Teach productive generalisation
+
+The model should be able to apply a rule to unfamiliar vocabulary.
+
+For example, a structural rule should apply to a new noun phrase or a new predicate whenever the relevant grammatical constraints are satisfied.
+
+This is more valuable than memorising a large number of sentence templates without learning what makes them valid.
+
+### 21.4 Include counterexamples and minimal contrasts
+
+A useful dataset should explain why two superficially similar constructions differ.
+
+It should distinguish:
+
+- A grammatical construction from a structurally invalid one.
+- A required complement from an optional modifier.
+- A main clause from a subordinate clause.
+- A finite verb from a non-finite verb.
+- Coordination from subordination.
+- A grammatical error from a contextual or stylistic problem.
+- A standard construction from a form that is acceptable only in particular registers or dialects.
+
+Counterexamples should be carefully labelled. Incorrect examples must not accidentally be presented as equally valid alternatives.
+
+### 21.5 Represent ambiguity rather than forcing one interpretation
+
+When a structure permits multiple interpretations, the dataset should preserve those alternatives and explain what distinguishes them.
+
+It should not arbitrarily assign one interpretation to every ambiguous sentence.
+
+### 21.6 Keep the scope of the grammar clear
+
+A model designed for standard British English should identify which conventions are specific to that variety and which are shared across English.
+
+It should also distinguish formal written English from informal speech and recognise legitimate variation.
+
+### 21.7 Do not confuse more data with more understanding
+
+A dataset containing many entries can still teach poor grammar if the entries contradict one another, omit important constraints or rely on memorised examples.
+
+Quality depends on the accuracy, coverage, consistency and compositional usefulness of the training material.
+
+A smaller collection of well-specified grammatical rules and carefully constructed contrasts may teach a particular structural concept better than a larger collection of repetitive sentences. A broad language model, however, will also need substantial varied data to learn lexical meaning, usage, discourse and the many exceptions found in real English.
+
+## 22. Research sources and further reading
+
+The analysis above combines established grammatical principles with information from online reference works. These are useful sources for checking specific rules and extending the analysis.
+
+[Cambridge grammar of English : a comprehensive guide : spoken and written English grammar and usage - Ronald Carter, Michael McCarthy - bookbot.sk](https://images.openai.com/static-rsc-4/YSRd5ORazGBjX_2iqdM5-pOO140QeG_Xz3zmvemZfy5XSUAstu8AVXCZu_m0EwzjzGoo86nDDQxCEMjTc3c7OGgZPMSnsOOlqVnqa3J-DncVf0KRE_1Ku_5xR_zrT2lm0i-7laltTVBkQ0utxWFc4rVE2tQ2dmSdt3_oM7T-ZEs?purpose=inline)
+
+1\. Cambridge Dictionary — English Grammar Today
+
+A comprehensive British English grammar reference covering word classes, phrases, clauses, sentence types, word order, questions, negation and relative clauses.
+
+Best for: practical standard British English grammar.
+
+[Open the grammar reference](https://dictionary.cambridge.org/grammar/british-grammar/?utm_source=chatgpt.com)
+
+[Websites](https://images.openai.com/static-rsc-4/BNWmpE4LBy1kcHlj38vzwXUhnkl-8AuEldZYEc8Ip9GQBCkQIqZYE5jKkp75P0VObAvuAUPYhws6lEyENjdhJvs-QTZ7QfKGN1pQPES_LI8G-_b_uV4-a1_2ZMbm0VIjUJoV6aJgono0Yabd9yFrRplcEwjQ9_CrXEPJswKgcIE?purpose=inline)
+
+2\. British Council — LearnEnglish Grammar
+
+Explains clause structure, verb patterns, auxiliary verbs, sentence formation and common learner difficulties.
+
+Best for: clear explanations of how constructions work.
+
+[Open British Council grammar resources](https://learnenglish.britishcouncil.org/free-resources/grammar?utm_source=chatgpt.com)
+
+[The Cambridge Grammar of the English Language](https://images.openai.com/static-rsc-4/cDM3Ct80LXITIxN5KIuG-FGeYLscnQ8WS5WrkaGIsKsCOQ_HEcU3K-O5hJejZBiZv1BY3tE_BbfsvOSyOUcySMQhszlT7VPCI2eJiZoaKeJlUXH2uvtZH_0kh8REWUqHPWNcLacTArHjeajwROHeukqoVtzhBk5N4OyITFufI8o?purpose=inline)
+
+3\. Huddleston and Pullum — The Cambridge Grammar of the English Language
+
+A major reference work for detailed grammatical analysis, including syntactic structure, clause types, complements, word classes, information structure and punctuation.
+
+Best for: technical and comprehensive grammatical analysis.
+
+[Open the Cambridge University Press reference](https://www.cambridge.org/core/books/cambridge-grammar-of-the-english-language/?utm_source=chatgpt.com)
+
+[A Student's Introduction to English Grammar by Rodney Huddleston, Geoffrey K. Pullum, Brett Reynolds, Paperback | Pangobooks](https://images.openai.com/static-rsc-4/NrTnSWMLpseTx6Hh9AhN3H81YuG5xTBj8BQM86CqN20woQIC8p3T--LKPsdhT-3Wf31YZZhyNCJAiv3dS2uRusb-5IGHZNeyiP2xQH6QJeOZuODFzFPJNALIvf3VHl_gPlkIze8u-YsI6rVxfBiKdlMlFaNk1Z_3Jqv2Jj77yaI?purpose=inline)
+
+4\. Huddleston and Pullum — A Student's Introduction to English Grammar
+
+Introduces the structure of English grammar in a more accessible technical framework, with chapters on verbs, phrases, clauses and grammatical relations.
+
+Best for: learning the analytical framework behind sentence formation.
+
+[Open the book reference](https://www.cambridge.org/highereducation/books/a-students-introduction-to-english-grammar/?utm_source=chatgpt.com)
+
+[About Language - Scott Thornbury](https://images.openai.com/static-rsc-4/WiYEiM0QMivbxK2ckiP56AVVoOoX6myRXvbjcCe_9_V2OEWU5h_Y4QdgLZ5-ZWJlEuYv8AjldANRxM4KRkFVF8klW5loGtLRonc-70zS5ZcGeKJe7oPpEKOUS7XZDPJyjxyYqUKYNlHwxA8-FP5_1EV9rHwcjGEMpxJjEBjJ2Rs?purpose=inline)
+
+5\. Scott Thornbury — About Language
+
+Covers simple and complex sentence structure, verb phrases, tense, aspect, modality, conditionals and other aspects of language analysis.
+
+Best for: connecting grammatical theory with language learning.
+
+[Open the Cambridge University Press reference](https://www.cambridge.org/core/books/about-language/?utm_source=chatgpt.com)
+
+These sources differ in depth and terminology. Where grammatical frameworks use different analyses, the important task is to define the terminology consistently rather than treating one framework's labels as universal.
+
+## 23. Final synthesis: the principles that govern sentence formation
+
+The entire analysis can be reduced to a set of interconnected principles.
+
+1\. Sentences are structured. Words combine into phrases, phrases into clauses, and clauses into sentences or larger grammatical constructions.
+
+2\. Categories and functions are different. A word's class does not, by itself, determine the grammatical role of the phrase containing it.
+
+3\. Heads constrain their constituents. Nouns, verbs, adjectives and prepositions determine which modifiers and complements are permitted in their constructions.
+
+4\. Predicates constrain clause patterns. A verb's valency helps determine which participants and complements can appear.
+
+5\. Word order carries grammatical information. English has a default order, but particular constructions permit or require alternatives.
+
+6\. Grammatical features interact. Tense, aspect, voice, modality, agreement, negation and clause type cannot always be chosen independently.
+
+7\. Clauses can be combined recursively. Coordination, subordination and embedding allow increasingly complex sentences to be formed.
+
+8\. Meaning depends on structure. The same words can communicate different relationships when their grammatical organisation changes.
+
+9\. Context affects interpretation. Reference, focus, ambiguity, register and communicative purpose influence how a sentence is understood.
+
+10\. Written conventions complement grammar. Punctuation and capitalisation represent sentence boundaries and relationships but cannot substitute for a valid grammatical structure.
+
+11\. Naturalness is broader than grammaticality. A sentence may be grammatically valid yet inappropriate, implausible or unnatural in its context.
+
+12\. Generalisation is the real objective. A model that learns the rules and constraints of sentence formation should be able to construct and analyse unfamiliar sentences, not merely reproduce examples it has seen.
+
+The most important conclusion is that English sentence formation is a compositional, hierarchical and constrained system. Its productive power comes from combining reusable grammatical units while respecting the relationships between them.
+
+For a general-purpose British English model, the appropriate foundation is therefore not a list of specific words or a collection of fixed sentence patterns. It is a consistent representation of phrase structure, clause structure, grammatical functions, verb patterns, grammatical features, semantic relationships, clause combination and contextual interpretation.

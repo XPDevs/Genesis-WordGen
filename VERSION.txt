@@ -1,0 +1,23 @@
+Genesis-SPT-7.0  (engine 1.8.0)
+Creator: XPDevs
+Project: Genesis-WordGen — a British English language engine that composes
+         every reply word by word, with an inspectable reasoning trace
+Architecture: rule-based parsing, semantics, clause realisation and
+              composition (Python standard library only); no LLM, no
+              neural network, no pretrained weights, no stored replies
+Language model: interpolated absolute-discounting 5-gram predictor over the
+                project's own text and a grammar-generated bootstrap corpus
+Model parameters: counted continuations in compact integer arrays; no weights
+                  and no gradient-descent training step
+Interaction: ./chat.sh; main.py --predict / --continue for next-token tools
+Conversation: discourse state, small talk, names, recap, continuation;
+              answers the engine's own questions in the next turn
+Parameter equivalent: 1 learned unit = 1 counted (context -> token) cell;
+              about 2.75 million counted units at start-up (see docs/PARAMETERS.md)
+Model scale: normal session ~1.55M tokens, ~2.75M counted cells; portable
+experimental model ~8.68M tokens, ~11.75M counted cells, 74 MB single file
+Generalisation: unknown terms answered from a head noun, nearest concept or
+                word form, labelled as generalisation instead of refused
+Knowledge: 831 curated concepts across 19 domains, plus identity and capabilities
+Portable models: ./chat.sh menu, main.py --model FILE, build_model.py
+Cache: .wordgen-cache/ (integer counts only; safe to delete)

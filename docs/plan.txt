@@ -1,0 +1,409 @@
+# Project: Build a Generalising British English Language Engine From Scratch in Python
+
+## 1. Overall objective
+
+Build a complete, working natural-language program from scratch in Python. It must be capable of interpreting user prompts and generating grammatically valid, meaningful, contextually appropriate responses in standard British English.
+
+The program must operate as a conventional software system, NOT as an AI model, LLM, neural network, external chatbot API, or pretrained language model.
+
+The objective is to develop a generalising language engine using explicit linguistic knowledge, compositional grammar, lexical information, semantic representations, contextual processing, inference, and reusable generation algorithms.
+
+The program must be able to construct new sentences from combinations it has never encountered before. It must not depend on retrieving a prewritten response or matching a prompt to a stored answer.
+
+Work directly inside the existing project folder. Do not switch to another project directory. Inspect the current files before making changes, preserve useful existing work, and implement the actual program rather than just describing how it could be built.
+
+## 2. Required knowledge files
+
+Create these two primary knowledge files in the project directory.
+
+### File 1: `how-sentences-are-formed`
+
+This file must contain a comprehensive, structured explanation of how sentences are formed in standard British English.
+
+It must cover, at minimum:
+
+- Syntax and compositional grammar.
+- Words, morphemes, phrases, clauses and sentences.
+- All major word classes and their grammatical functions.
+- Noun phrases, verb phrases, adjective phrases, adverb phrases and preposition phrases.
+- Phrase heads, modifiers, complements, determiners and constituent structure.
+- Subjects, predicates, objects, complements, adjuncts and adverbials.
+- Verb valency and argument structure.
+- Major English clause patterns.
+- Finite and non-finite clauses.
+- Main and subordinate clauses.
+- Declarative, interrogative, imperative and exclamative constructions.
+- Direct and indirect questions.
+- Negation and negative scope.
+- Tense, aspect, voice, mood, modality and agreement.
+- Auxiliary verbs and their ordering.
+- Subject–verb agreement.
+- Coordination, subordination, embedding and recursion.
+- Relative clauses, content clauses, conditional clauses and non-finite subordinate clauses.
+- Standard English word order and permitted variations.
+- Semantic roles and the relationship between grammatical functions and meaning.
+- Predicate–argument relationships.
+- Quantification, reference, anaphora, ambiguity and scope.
+- Pragmatics, context, discourse, information structure, focus and emphasis.
+- Sentence length, complexity and information density.
+- British English grammar, register and legitimate variation.
+- Punctuation, capitalisation and written sentence boundaries.
+- Grammatical errors and how to diagnose them.
+- A general algorithm for analysing and constructing sentences.
+- How to validate a sentence before presenting it to a user.
+- Examples of valid and invalid structures, with explanations.
+- Algorithms for generalising grammatical rules to previously unseen combinations.
+
+Do not turn this file into a dictionary of specific sentences. It must primarily describe general rules, relationships, constraints, algorithms and grammatical principles.
+
+Use consistent terminology. Distinguish grammatical rules from tendencies, stylistic recommendations and dialect-dependent patterns. Do not incorrectly present a single word order or sentence template as the only possible construction.
+
+Make the file sufficiently detailed to serve as the language engine's primary grammatical specification.
+
+### File 2: `british-words`
+
+Create a structured British English lexical knowledge base.
+
+The objective is to cover as much of the English lexicon as can be obtained and maintained legitimately, including British English spelling conventions, inflections, derivations, compounds, grammatical properties, meanings, usage restrictions and relationships between words.
+
+Do not falsely claim that the file contains literally every British English word. English has no universally complete, permanently fixed list of words. Instead, build a lexical system that can grow, accept new entries, generate permitted inflections, and represent unknown words without crashing.
+
+Design a documented, extensible format. Prefer JSON Lines, JSON, or another format that can be processed reliably by Python.
+
+Where available, a lexical entry should support fields such as:
+
+- Canonical lemma.
+- Surface forms and inflections.
+- Part of speech.
+- Pronunciation or phonological information, if available.
+- British spelling variants and relevant regional variants.
+- Definitions and distinct senses.
+- Grammatical features.
+- Verb valency and permitted complement patterns.
+- Countability and noun number behaviour.
+- Transitivity and intransitive uses.
+- Adjective gradability and comparative forms.
+- Derivational relationships.
+- Synonyms and antonyms, where justified.
+- Semantic categories.
+- Common collocations.
+- Register and domain.
+- Usage restrictions.
+- Source and provenance.
+- Confidence and verification status.
+
+Do not invent dictionary definitions, word frequencies, synonyms or grammatical properties and present them as verified facts.
+
+Use legitimate resources already present in the project where appropriate. If external dictionaries or lexical datasets are needed, identify appropriate sources and their licences before incorporating their contents. Respect copyright, database rights, attribution requirements and redistribution conditions.
+
+Do not assume that an installed system dictionary is comprehensive or specifically British English. Record the origin and limitations of every imported dataset.
+
+The lexical system must support adding new entries without changing the core program.
+
+## 3. Strict implementation requirements
+
+Implement the system from scratch in Python.
+
+The core engine must not use:
+
+- OpenAI APIs or other chatbot APIs.
+- LLMs or pretrained language models.
+- Neural networks or pretrained AI weights.
+- Transformer models.
+- Cloud-based inference services.
+- Hardcoded prompt-to-response mappings.
+- Large collections of manually written example responses presented as intelligence.
+- A fixed list of sentence templates as the main generation mechanism.
+- Random word selection as a substitute for grammar.
+- External AI systems to answer user prompts.
+
+Do not use a pretrained NLP pipeline to perform the core language understanding or generation.
+
+Use Python's standard library for the core implementation wherever practical. External packages may be considered for non-intelligent infrastructure only when necessary, documented and justified. Do not silently add dependencies.
+
+This is a conventional rule-based language-processing program. Do not describe it as conscious, sentient or equivalent to a modern LLM.
+
+## 4. Required architecture
+
+Design and implement a modular engine with clearly separated responsibilities.
+
+At minimum, create the following logical components:
+
+### A. Lexical engine
+
+Loads `british-words`, indexes entries, retrieves lexical information, recognises inflected forms, and supports controlled morphological generation.
+
+Implement rules for regular inflection and explicit lexical exceptions for irregular forms.
+
+Do not assume that every unknown word is invalid. Support unknown-word handling and a controlled mechanism for adding or reviewing new lexical entries.
+
+### B. Morphological engine
+
+Analyse and generate word forms.
+
+Support the major English morphological processes, including regular plural formation, possessives, verb inflections, participles, comparative and superlative forms, derivation and relevant irregular forms.
+
+Never apply a morphological rule when its conditions are not satisfied.
+
+### C. Tokeniser and input analyser
+
+Split user input into tokens and preserve punctuation and useful formatting.
+
+Recognise sentence boundaries, contractions, questions, quoted material and common written constructions.
+
+Do not treat tokenisation as equivalent to understanding.
+
+### D. Grammar engine
+
+Implement a compositional grammar based on `how-sentences-are-formed`.
+
+Represent grammatical categories, phrase structure, clause structure, dependencies and grammatical features explicitly.
+
+Support multiple legal constructions rather than relying on one fixed SVO template.
+
+The parser must identify possible grammatical analyses and distinguish uncertainty from certainty.
+
+### E. Semantic representation
+
+Represent the meaning of a prompt in a structured, inspectable form.
+
+Support entities, properties, events, participants, relations, time, negation, quantification, modality, reference and clause relationships.
+
+Separate semantic roles from grammatical functions.
+
+Do not assume that the grammatical subject is always the agent.
+
+### F. Context manager
+
+Maintain conversation history in structured form during the running session.
+
+Track relevant entities, references, prior propositions, unresolved questions and user instructions.
+
+Use explicit rules for resolving references. When an interpretation cannot be established reliably, ask a clarifying question instead of inventing information.
+
+Do not claim to remember information that has not been stored.
+
+### G. Reasoning and intent engine
+
+Determine what a user is requesting using compositional analysis and reusable rules.
+
+Support common intents such as asking a question, requesting an explanation, giving an instruction, requesting a transformation, providing information and asking for a comparison.
+
+Do not implement this as an exhaustive list of exact prompt strings.
+
+Develop compositional interpretation so that intent can be inferred from new combinations of words and constructions.
+
+Support simple rule-based inference where premises and relationships are explicitly represented.
+
+Do not pretend to have general factual knowledge when no appropriate knowledge source is available.
+
+### H. Sentence planner
+
+Convert an internal meaning representation into a grammatical sentence plan.
+
+Choose a suitable clause type, predicate, argument structure, grammatical features, constituent order, and clause-combination strategy.
+
+Allow multiple valid sentence structures where appropriate.
+
+### I. Sentence realiser
+
+Convert the sentence plan into written British English.
+
+Apply morphological rules, agreement, auxiliary ordering, constituent ordering, contractions where suitable, and punctuation.
+
+Generate new combinations compositionally rather than retrieving a stored response.
+
+### J. Validator
+
+Check generated sentences for:
+
+- Grammatical completeness.
+- Subject–verb agreement.
+- Valid verb forms.
+- Correct auxiliary ordering.
+- Verb valency and complement compatibility.
+- Phrase and clause compatibility.
+- Valid coordination and subordination.
+- Appropriate negation and question formation.
+- Clear references.
+- Semantic consistency.
+- Punctuation and sentence boundaries.
+- British English spelling and relevant usage conventions.
+
+If a sentence fails validation, repair it using grammatical operations or generate an alternative. Never enter an infinite repair loop.
+
+If the engine cannot establish a reliable response, it should explain the limitation or ask a useful clarification question rather than fabricate a confident answer.
+
+## 5. Generalisation is mandatory
+
+The central requirement is the ability to generalise.
+
+The engine must construct sentences by combining reusable grammatical structures with lexical and semantic information.
+
+For example, learning a grammatical pattern must allow the engine to use that pattern with previously unseen compatible nouns, verbs, adjectives, and phrase combinations.
+
+The engine must support:
+
+- Nested phrases.
+- Multiple clause patterns.
+- Embedded clauses.
+- Coordination and subordination.
+- Variable constituent lengths.
+- Different tense and aspect combinations.
+- Active and passive constructions where licensed.
+- Negative and interrogative constructions.
+- Pronoun reference.
+- Modifiers and complements.
+- New combinations of familiar lexical items.
+- Unknown-word handling.
+- Incremental expansion of grammatical and lexical knowledge.
+
+Do not solve a failed generalisation test by adding a special case for that exact test sentence.
+
+Instead, identify the missing grammatical rule, lexical property, semantic relation or general inference mechanism and implement it at the appropriate level.
+
+A new rule must improve a class of constructions, not just one response.
+
+## 6. User interaction
+
+Create a usable command-line interface that allows a person to type natural-language prompts and receive responses.
+
+The interaction should support:
+
+- Multiple turns in one session.
+- Questions and follow-up questions.
+- Requests to explain or rephrase something.
+- Requests to construct sentences.
+- Requests to correct grammatical errors.
+- Requests to analyse sentence structure.
+- Requests involving conditions, comparisons and negation.
+- Requests requiring clarification.
+- Clear error handling.
+
+The program should display responses naturally and use standard British English conventions.
+
+Do not make every response follow an identical sentence pattern.
+
+Do not return the same generic answer for unrelated prompts.
+
+If a request requires factual knowledge that is absent from the lexical database, grammar rules or other explicitly implemented knowledge sources, distinguish what the engine can infer from what it cannot establish.
+
+## 7. No hardcoded responses does not mean no rules
+
+Use this distinction throughout development:
+
+Allowed:
+- General grammatical rules.
+- General morphological algorithms.
+- Lexical entries with documented properties.
+- Compositional semantic representations.
+- Reusable inference rules.
+- General-purpose question and intent analysis.
+- General algorithms for sentence planning and realisation.
+- Explicit, documented exceptions to genuinely irregular linguistic rules.
+
+Not allowed:
+- Matching exact prompts to prewritten responses as the main mechanism.
+- Building a chatbot by writing thousands of response strings.
+- Special-casing each new test example.
+- Pretending a fixed collection of templates provides general language understanding.
+
+All generated content should be assembled from the system's general rules, lexical information, semantic representations and supported knowledge.
+
+## 8. Testing and evaluation
+
+Create a comprehensive automated test suite.
+
+Test grammatical phenomena individually and in combination.
+
+Include:
+
+- Basic clause patterns.
+- Complex noun phrases.
+- Auxiliary chains.
+- Agreement.
+- Tense and aspect.
+- Negation.
+- Direct and indirect questions.
+- Imperatives.
+- Passive constructions.
+- Coordination.
+- Subordination.
+- Relative clauses.
+- Embedded content clauses.
+- Conditional constructions.
+- Non-finite clauses.
+- Ambiguity.
+- Pronoun reference.
+- Unknown words.
+- British spelling conventions.
+- Punctuation.
+- Multi-turn context.
+- Novel combinations not used during development.
+
+For every major grammatical rule, provide positive tests, negative tests and tests of its boundaries.
+
+Keep a separate held-out generalisation test set. Do not tune the system by adding special cases for individual held-out examples.
+
+Measure grammatical accuracy, task completion, consistency, appropriate clarification, and performance on unseen combinations.
+
+Clearly distinguish measured performance from assumptions. Do not claim that the program can understand every prompt unless this is demonstrated by reliable testing.
+
+## 9. Development workflow
+
+Follow this sequence.
+
+1. Inspect the current project directory, its existing files and the available Python environment.
+2. Create the two required knowledge files.
+3. Design the architecture and document its modules and interfaces.
+4. Implement the lexical loader and morphological engine.
+5. Implement the parser and compositional grammar.
+6. Implement the semantic representation and context manager.
+7. Implement the intent analyser and reasoning rules.
+8. Implement sentence planning, realisation and validation.
+9. Connect the components to the command-line interface.
+10. Write automated tests and held-out generalisation tests.
+11. Run the tests and fix actual failures.
+12. Profile performance and address major bottlenecks.
+13. Document installation, usage, architecture, limitations and future development.
+
+Do not stop after creating placeholder files or a basic demonstration.
+
+Do not claim a module is complete until it is implemented and tested.
+
+Work incrementally, run the relevant tests after changes, and keep the project runnable throughout development.
+
+If the project is too large to finish in one pass, complete a coherent working foundation first, then continue expanding it. Report what is implemented, what is tested and what remains incomplete.
+
+## 10. Quality and maintainability
+
+Use clean Python with type annotations, meaningful names, docstrings and sensible module boundaries.
+
+Avoid unnecessary dependencies, duplicate implementations, unexplained magic numbers and unbounded loops.
+
+Make the knowledge files the primary source of linguistic rules and lexical information wherever practical, so the grammar can be expanded without rewriting the engine.
+
+Validate input files and report malformed entries clearly.
+
+Include reproducible tests and document all external data sources.
+
+Do not silently discard useful existing project work.
+
+## 11. Definition of success
+
+The project is successful only when it can:
+
+1. Run locally using Python.
+2. Operate without external AI inference.
+3. Load and use the two knowledge files.
+4. Parse and generate more than a small fixed collection of sentence patterns.
+5. Generalise grammatical rules to unseen combinations.
+6. Maintain relevant context across multiple turns.
+7. Detect uncertainty and unsupported factual requests.
+8. Validate its own generated sentences.
+9. Pass a meaningful automated test suite.
+10. Explain its architecture and limitations accurately.
+
+Begin by inspecting the current folder. Then implement the project in the folder itself.
+
+Do not merely return a plan. Create the files, implement the code, run the tests, and continue improving the working program until the requirements above are met or a specific technical limitation prevents further progress.
